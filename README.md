@@ -73,6 +73,7 @@ Closed source, listed for completeness because people compare against them.
 - [XBOW](https://xbow.com/) - Autonomous offensive security platform; famously topped a HackerOne leaderboard.
 - [NodeZero](https://www.horizon3.ai/) - Horizon3.ai autonomous pentest and validation platform.
 - [Pentera](https://pentera.io/) - Automated security validation platform.
+- [Reactive Security](https://reactive.security/ai-penetration-testing/) - AI penetration testing for web applications on verified domains, with administrator authorization.
 
 ## Benchmarks and Evaluation
 
